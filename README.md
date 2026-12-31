@@ -1,5 +1,7 @@
 # Dear You · 冬日来信（Tauri Windows 桌面版）
 
+[![Tauri v2](https://img.shields.io/badge/Tauri-v2-24C8DB?logo=tauri&logoColor=white)](https://v2.tauri.app/) [![Platform](https://img.shields.io/badge/Platform-Windows%20x64-0078D6?logo=windows&logoColor=white)](https://github.com/bocchi66/dear-you-tauri/releases) [![Upstream](https://img.shields.io/badge/Upstream-SteinaGate%2Fdear--you-181717?logo=github)](https://github.com/SteinaGate/dear-you)
+
 给想一起过圣诞的人，做一份属于你们的冬日来信。
 
 把可以编辑的纸雕贺卡和粒子圣诞树放进同一个桌面应用：写下祝福，调整树的颜色、光带和树顶，选择落雪或光点，再把这份心意保存下来。
@@ -30,10 +32,11 @@ A Tauri v2 Windows desktop edition of **Dear You · 冬日来信** — customiza
 - **Windows 原生「另存为」导出**：通过 `src-tauri/src/lib.rs` 中的 `save_file` 命令与 `tauri-plugin-dialog` 接入系统原生保存弹窗，并在 `file-save.js` 中对 HTML / PNG / JSON 导出自动使用原生路径选择与保存结果提示；在普通网页浏览器中运行仍自动回退为原有的浏览器下载逻辑。
 - **NSIS 简体中文安装包**：配置当前用户免管理员权限安装，默认内置 Windows WebView2 运行时检测。
 - **应用图标**：从 `docs/images/cover.png` 居中裁剪并生成桌面端全套 `.ico` / `.png` 图标。
+- **「关于」弹窗与外链跳转**：在底部 Dock 栏新增「关于」入口（预览与赠送版中自动隐藏），通过 `open_external_url` 命令调用系统默认浏览器打开本项目与原项目 GitHub 仓库。
 
 ## 下载与安装（Windows）
 
-1. 前往本仓库的 **Releases** 页面下载最新安装包 `Dear You_0.4.0_x64-setup.exe`。
+1. 前往本仓库的 [**Releases**](https://github.com/bocchi66/dear-you-tauri/releases) 页面下载最新安装包 `Dear You_0.4.0_x64-setup.exe`。
 2. 双击运行安装向导（简体中文界面，默认安装到当前用户目录，无需管理员权限）。
 3. 安装完成后，从桌面快捷方式或开始菜单启动 **Dear You** 即可离线使用。
 
