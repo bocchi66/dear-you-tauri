@@ -69,7 +69,8 @@ npm run tauri:build
 - EXE 安装包：`src-tauri/target/release/bundle/nsis/Dear You_0.4.0_x64-setup.exe`
 - 独立可执行文件：`src-tauri/target/release/dear-you.exe`
 
-> **提示**：原项目静态网页构建与本地预览命令依然完整保留，可执行 `npm run build`、`npm start`（访问 `http://127.0.0.1:8789`）或 `npm run package:web`。
+> **提示**：原项目静态网页构建与本地预览命令依然完整保留，可执行 `npm run build`、`npm start`（访问 `http://127.0.0.1:8789`）或 `npm run package:web`。  
+> 若构建时遇到 Cargo 无法连接 `crates.io`（例如本机存在未开启的系统代理），可在 PowerShell 中先执行 `$env:NO_PROXY="*"` 后再运行 `npm run tauri:build`。
 
 ## 保存与隐私
 
